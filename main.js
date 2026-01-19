@@ -61,7 +61,6 @@ console.log("\n");
 // Câu 7
 
 const totalInventoryValue = products.reduce((sum, p) => {
-  // chắc chắn p.price và p.quantity là số
   const value = Number(p.price) * Number(p.quantity);
   return sum + value;
 }, 0);
